@@ -1,0 +1,58 @@
+Phase 1: How to Launch the App (The Setup)
+Because this app uses advanced AI models and accesses the camera, it cannot be opened by just double-clicking the index.html file. It must be run on a local server.
+
+Open VS Code: Launch Visual Studio Code on your laptop.
+
+Open the Project Folder: Go to File > Open Folder... and select the folder that contains your index.html, style.css, and script.js files.
+
+Start the Live Server: In the file explorer panel on the left, right-click your index.html file and select "Open with Live Server". (Alternatively, click the "Go Live" button in the bottom right corner of the VS Code window).
+
+Allow Permissions: Your default web browser (like Chrome) will open to the app. A popup will appear near the address bar asking for Camera and Microphone permissions. You must click "Allow".
+
+Wait for the AI: The screen will say "Loading AI Models...". Wait a few seconds for the Google MediaPipe model to download. When it changes to "AI Ready!", the app is live.
+
+Phase 2: How to Use the App (The Experience)
+Your app is designed to assist specially-abled users through voice, visual, or gesture-based interaction. Here is how a user flows through the experience:
+
+Step 1: The Proximity Wake-Up
+
+The Action: The kiosk starts in "Sleep Mode" with a welcome screen. Walk up to the laptop and simply wave your hand (or hold up any hand shape) in front of the webcam.
+
+The Result: The AI detects your hand, hides the welcome screen, reveals the main menu, and the voice AI greets you by saying, "Welcome. What would you like to order?"
+
+Step 2: Activating Accessibility (High Contrast)
+
+The Action: For users with visual impairments, standard white screens can be hard to read. Speak out loud and say, "High contrast mode."
+
+The Result: The microphone hears the command and instantly flips the entire application to a stark black-and-yellow color scheme. The voice AI will confirm, "High contrast mode toggled." You can say it again to turn it off.
+
+Step 3: Placing an Order (Multi-Modal Input)
+Users can mix and match how they order based on their preference or ability.
+
+To Order a Burger:
+
+Gesture: Hold a Thumbs Up (👍) to the camera.
+
+Voice: Say "Burger."
+
+To Order Fries:
+
+Gesture: Hold up a Peace Sign (✌️) to the camera.
+
+Voice: Say "Fries."
+
+The Result: Whenever an item is ordered, three things happen instantly:
+
+The item drops into the "Live Cart" on the right side of the screen.
+
+The total price updates mathematically.
+
+The voice AI reads the action out loud (e.g., "Burger added to your order") to provide auditory confirmation.
+
+Step 4: The Smart Checkout
+
+The Action: When the user is done ordering, they can either hold up a Closed Fist (✊) to the camera or say "Checkout."
+
+The Result: 1. The voice AI calculates the total and speaks it out loud (e.g., "Your total is 8 dollars and 98 cents. Please hold your card up to the camera to pay.").
+2. The screen displays a "Processing payment..." message.
+3. After 4 seconds, the app simulates a successful payment, clears the cart, resets the total to $0.00, and thanks the user out loud.

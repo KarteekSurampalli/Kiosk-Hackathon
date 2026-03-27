@@ -1,0 +1,108 @@
+:root {
+    --bg-color: #f0f2f5;
+    --text-color: #333;
+    --card-bg: white;
+    --border-color: #e0e0e0;
+    --accent-color: #007bff;
+    --success-color: #28a745;
+}
+
+/* HIGH CONTRAST MODE VARIABLES */
+body.high-contrast {
+    --bg-color: #000000;
+    --text-color: #ffff00;
+    --card-bg: #000000;
+    --border-color: #ffff00;
+    --accent-color: #ffff00;
+    --success-color: #ffff00;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+/* Screens */
+#welcome-screen {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: var(--card-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    transition: opacity 0.5s ease;
+}
+#welcome-screen.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+#kiosk-container {
+    background: var(--card-bg);
+    width: 90%;
+    max-width: 1000px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 2px solid var(--border-color);
+    transition: opacity 0.5s ease;
+}
+#kiosk-container.hidden {
+    display: none;
+}
+
+/* Layout */
+header { text-align: center; margin-bottom: 20px; }
+.hint { font-size: 0.9rem; font-style: italic; opacity: 0.8; }
+.layout { display: flex; gap: 30px; }
+.menu { flex: 2; display: flex; gap: 20px; flex-wrap: wrap; }
+
+/* Buttons */
+.menu-item {
+    flex: 1; min-width: 200px;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 20px;
+    border: 3px solid var(--border-color);
+    border-radius: 15px;
+    background: var(--card-bg);
+    color: var(--text-color);
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.menu-item:hover { transform: scale(1.05); border-color: var(--accent-color); }
+.emoji { font-size: 50px; margin-bottom: 10px; }
+.name { font-size: 24px; font-weight: bold; }
+.price { font-size: 20px; color: var(--success-color); margin: 10px 0; }
+.gesture-hint { font-size: 14px; opacity: 0.7; }
+
+/* Cart Sidebar */
+.cart-sidebar {
+    flex: 1;
+    border-left: 2px dashed var(--border-color);
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+}
+#cart-items { list-style: none; padding: 0; flex-grow: 1; font-size: 18px;}
+#cart-items li { margin-bottom: 10px; border-bottom: 1px solid var(--border-color); padding-bottom: 5px;}
+.cart-total { font-size: 24px; font-weight: bold; margin: 20px 0; }
+.checkout-btn {
+    background: var(--success-color);
+    color: white;
+    font-size: 20px; padding: 15px;
+    border: none; border-radius: 10px;
+    cursor: pointer; width: 100%;
+}
+body.high-contrast .checkout-btn { color: black; }
+
+/* Hide video physically, but keep it active for AI */
+video { opacity: 0.01; position: absolute; width: 1px; height: 1px; }

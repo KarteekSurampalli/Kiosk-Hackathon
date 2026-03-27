@@ -1,0 +1,35 @@
+1. Touchless Gesture Controls (Computer Vision)
+
+Proximity Wake-Up: The kiosk "sleeps" on a welcome screen and magically wakes up to display the menu the moment the webcam detects any hand gesture.
+
+Sign Language/Gesture Ordering: Maps specific hand shapes to actions:
+
+👍 Thumbs Up: Orders a Burger
+
+✌️ Peace Sign (Victory): Orders Fries
+
+✊ Closed Fist: Triggers the Checkout process
+
+Gesture Cooldowns: Includes a 2-second buffer between gestures so users don't accidentally order 50 burgers by holding their thumb up too long.
+
+2. Conversational Voice AI (Natural Language)
+
+Voice Ordering: Actively listens for keywords like "Burger", "Fries", or "Checkout" and processes the order entirely hands-free.
+
+Audio Feedback (Text-to-Speech): Confirms actions out loud for visually impaired users (e.g., stating "Burger added to your order").
+
+Smart Total Reading: When checking out, the AI dynamically reads the exact cart total out loud (e.g., "Your total is 8 dollars and 98 cents. Please hold your card up to the camera to pay.").
+
+3. Advanced Accessibility Features ("Tech for Good")
+
+Voice-Activated High Contrast Mode: If a user with low vision says "High Contrast Mode," the entire app instantly flips to a stark black-and-yellow color scheme for maximum readability.
+
+Multi-Modal Input: Users can seamlessly switch between voice, gestures, or standard mouse clicks depending on their specific physical needs.
+
+4. Polished UI/UX (The App Experience)
+
+Live Shopping Cart: A dynamic sidebar that visually updates every time an item is added, keeping a running list of the user's order.
+
+Real-Time Price Calculation: Automatically calculates and displays the correct dollar total based on the items in the cart.
+
+Simulated Payment Flow: Provides a realistic delay and success message during checkout to simulate processing a real credit card.

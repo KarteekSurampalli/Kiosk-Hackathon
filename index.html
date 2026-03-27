@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiosk Vision - Pro Prototype</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="welcome-screen" class="active">
+        <h1>👋 Step up to the camera to begin</h1>
+        <p id="loading-text">Loading AI Models...</p>
+        <div class="camera-preview">
+            <video id="webcam-welcome" autoplay playsinline></video>
+        </div>
+    </div>
+
+    <div id="kiosk-container" class="hidden">
+        <header>
+            <h1>Accessible Kiosk</h1>
+            <p id="status-text">Speak your order, or use hand gestures!</p>
+            <p class="hint">Try saying: "High Contrast Mode"</p>
+        </header>
+
+        <div class="layout">
+            <div class="menu">
+                <button id="btn-burger" class="menu-item" onclick="handleOrder('Burger', 5.99)">
+                    <span class="emoji">🍔</span>
+                    <span class="name">Burger</span>
+                    <span class="price">$5.99</span>
+                    <span class="gesture-hint">👍 Thumbs Up</span>
+                </button>
+                <button id="btn-fries" class="menu-item" onclick="handleOrder('Fries', 2.99)">
+                    <span class="emoji">🍟</span>
+                    <span class="name">Fries</span>
+                    <span class="price">$2.99</span>
+                    <span class="gesture-hint">✌️ Peace Sign</span>
+                </button>
+            </div>
+
+            <div class="cart-sidebar">
+                <h2>Your Order</h2>
+                <ul id="cart-items">
+                    </ul>
+                <div class="cart-total">
+                    Total: $<span id="total-price">0.00</span>
+                </div>
+                <button id="btn-checkout" class="checkout-btn" onclick="handleCheckout()">
+                    💳 Checkout (✊ Fist)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
